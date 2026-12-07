@@ -1,0 +1,14 @@
+{
+  "name": "recarnet-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "back-end de Recarnet, un site de carnet de recettes",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Alzorath57",
+  "license": "UNLICENSED",
+  "type": "commonjs"
+}
