@@ -1,8 +1,10 @@
 # Recarnet - application de carnet de recettes
 
-- Projet en cours de développement.
+> 🚧 Projet en cours de développement
 
-Application web de carnet de recettes personnel, destinée à des utilisateurs qui veulent enregistrer leurs recettes en sécurité.
+Recarnet est une application web pour enregistrer ses recettes personnelles.
+Elle est née du besoin d'un boulanger : garder ses recettes et ses pourcentages du boulanger au même endroit.
+Chaque utilisateur a son propre carnet privé, protégé par son compte.
 
 ## Stack technique
 
@@ -10,3 +12,14 @@ Application web de carnet de recettes personnel, destinée à des utilisateurs q
 - Back-end : **Node.js** + **Express** + **TypeScript**
 - Base de données : **PostgreSQL**
 - Authentification : **bcrypt** + **JWT**
+
+## Avancement
+
+- [x] Cadrage du projet (fonctionnalités V1 et V2)
+- [x] Maquettes (mobile first)
+- [x] Schéma de la base de données PostgreSQL (utilisateurs, recettes, ingrédients, étapes)
+- [ ] API des recettes (lire, créer, modifier, supprimer)
+- [ ] Authentification (inscription et connexion)
+- [ ] Recherche par titre, ingrédient ou catégorie
+- [ ] Interface en React
+- [ ] Mise en ligne
