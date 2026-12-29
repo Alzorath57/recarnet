@@ -28,7 +28,7 @@ CREATE TABLE recettes (
     date_modification TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 
--- Ingredients de la recette : une ligne par ingrédient, rangés dans l'ordre par position
+-- Ingrédients de la recette : une ligne par ingrédient, rangés dans l'ordre par position
 CREATE TABLE ingredients (
     id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     recette_id INTEGER NOT NULL REFERENCES recettes(id) ON DELETE CASCADE,
@@ -39,7 +39,7 @@ CREATE TABLE ingredients (
     CONSTRAINT ingredient_position_unique UNIQUE (recette_id, position)
 );
 
--- Etapes de la recette : une ligne par étape, rangés dans l'ordre par position
+-- Étapes de la recette : une ligne par étape, rangées dans l'ordre par position
 CREATE TABLE etapes (
     id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     recette_id INTEGER NOT NULL REFERENCES recettes(id) ON DELETE CASCADE,
