@@ -18,8 +18,10 @@ Chaque utilisateur a son propre carnet privé, protégé par son compte.
 - [x] Cadrage du projet (fonctionnalités V1 et V2)
 - [x] Maquettes (mobile first)
 - [x] Schéma de la base de données PostgreSQL (utilisateurs, recettes, ingrédients, étapes)
+- [x] Mise en place du back-end (serveur Express connecté à PostgreSQL)
+- [x] Inscription des utilisateurs
+- [ ] Connexion des utilisateurs (JWT)
 - [ ] API des recettes (lire, créer, modifier, supprimer)
-- [ ] Authentification (inscription et connexion)
 - [ ] Recherche par titre, ingrédient ou catégorie
 - [ ] Interface en React
 - [ ] Mise en ligne
